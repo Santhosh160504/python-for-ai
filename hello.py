@@ -6,3 +6,5 @@ def check_weater(temp):
         print("It's not hot outside")
 
 check_weater(10)
+
+print("Hello World")
