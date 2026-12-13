@@ -8,3 +8,9 @@ def check_weater(temp):
 check_weater(10)
 
 print("Hello World")
+print("Hello World")
+a=9
+b=9
+print(a+b)
+
+print("Hello World")
