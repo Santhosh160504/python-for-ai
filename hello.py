@@ -1,0 +1,8 @@
+def check_weater(temp):
+    
+    if temp>80:
+        print("It's hot outside")
+    else:
+        print("It's not hot outside")
+
+check_weater(10)
